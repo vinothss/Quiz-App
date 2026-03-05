@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleDisplayName</key>
+	<string>Quiz Master</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Quiz Master uses the microphone to capture spoken answer choices in car mode.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Quiz Master uses speech recognition to understand spoken answer choices like Option 1, 2, 3, or 4.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>
